@@ -1,0 +1,555 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;  
+  font-family:"Roboto", sans-serif;
+}
+#contenedor_mayor{
+    background-color: #cfceca;
+    width: 100%; 
+}
+.contenedor-texto{
+    padding: 4% 7%;
+    color: #342718; 
+    line-height: 130%;
+    font-size: 1.1rem;
+    text-align: justify;
+}
+p{
+    margin-bottom: 1rem;   
+}
+strong, em{
+    color: #8A0914;   
+}
+.botones{
+    color: #e0e1e0;
+    padding: .6rem; 
+    margin: 1.5rem 0; 
+    display: inline-block;
+    text-decoration: none;
+    background-color: #871e27; 
+    border-radius: .5rem;
+    box-shadow: inset 5px 5px 6px rgba(0, 0, 0, 0.459);  
+}
+.botones:hover{
+    box-shadow: inset 5px 5px 9px #db5349;
+    box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.632);
+    background: linear-gradient(to bottom right,#871e27,#871e27, #560c13);    
+}
+h2{
+    font-size: 1.6rem;
+    line-height: 100%;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    color: #8A0914;
+    text-align: center;
+}
+header{
+    width: 100%;
+    border-top: 1px solid transparent; 
+    text-align: center;
+    background-image: url(./imagenes/banner-movil.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: calc(100vw * 717 / 575); 
+    position: relative;
+}
+#logo{
+    width: 9%;
+    padding-bottom: 9%;
+    height: auto;
+    background-image: url(./imagenes/icono_celular.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-size: 0px;
+    margin-left: 7%;
+    margin-top: 5%;  
+    margin-bottom: .5rem;
+}   
+#logo-cont{
+    border-bottom: 2px solid #8A0914;
+    padding-bottom: 1%;
+    display: block;
+}
+#parrafo_banner h1{
+    font-size: 12vw;
+    font-weight: 800 ;
+}
+#parrafo_banner{
+   width: 100%;
+   font-size: .9rem;
+   font-weight: 400;
+   text-align: center;
+   color: #8A0914;
+   margin-bottom: auto;
+   padding-left: 7%;
+   padding-right: 7%;
+   position: absolute;  
+   bottom: 5%;           
+   left: 50%;
+   transform: translateX(-50%);
+}
+
+#tarjetas-flip{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4vw; 
+}
+.card{
+    width: 17.5rem;
+    height: 17.5rem;
+    position:relative;
+}
+.card div{
+    width: 100%;
+    height:100%;
+    position: absolute;
+    backface-visibility: hidden;
+    overflow: hidden;
+    transition: .5s;
+    border-radius: 1.5rem;
+}
+.card .front{
+    padding: 1rem;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.292);
+    background-size: cover;
+    background-position: center;
+}
+.card .back{
+    background:  #1b1a16e8;
+    padding: 2rem;
+    color: #cfceca;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 250; 
+    transform: perspective(600px) rotateY(180deg);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.292);
+}
+.card:hover .front{
+    transform: perspective(900px) rotateY(180deg);
+    transition: 1s;
+}
+.card:hover .back{
+    transform: perspective(900px) rotateY(360deg);
+    transition: 1s;
+}
+.back h3{
+    color: #cfceca;
+    line-height: 100%;
+    font-size: 1.5rem;
+    text-align: center;   
+    margin-bottom: 1rem;       
+}
+.back p{
+    margin-top: .2rem;
+    padding-bottom: 7%;
+    border-bottom: #cfceca solid 1px;
+    text-align: center;
+    margin-bottom: .5rem;  
+}
+#genesis{
+    background-image: url(./imagenes/genesis_celu.webp);
+}
+#psicologia{
+    background-image: url(./imagenes/psicologia-celu.webp);
+}
+#costo{
+    background-image: url(./imagenes/costo-celu.webp);
+}
+#inovacion{
+    background-image: url(./imagenes/tradicion-celu.webp);
+}
+
+#argumento h2{
+    margin-top: 6%;
+    margin-right: 7%;
+    margin-left: 7%;
+    margin-bottom: 0;
+}
+main p:nth-last-child(1) {
+    color: #8A0914;
+    border-left: #8A0914 solid 2px;
+    border-right: #8A0914 solid 2px;
+    padding: 1.6rem 1rem;
+    font-style: italic;
+}
+.imagen_argumento{
+    width: 100%;
+    height: calc(45vw * 575 / 384);
+    background-image: url(./imagenes/banner_pelicula_celular.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    max-height: 384px;
+}
+#dos{
+    background-image: url(./imagenes/banner_argumentofinal_celular.webp);
+    width: 100%;
+    height: calc(44vw * 575 / 384);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    max-height: 384px;
+    margin-bottom: 2%;
+}
+.oculto {
+    display: none;
+}
+#caja:target .oculto {
+    display: inline-block;
+}
+#caja:target .mas{
+    display: none;
+}
+#comentarios{
+    border-top: #8A0914 solid 2px;
+}
+.comentario {
+  margin: 4% auto;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.301);
+  padding: 20px;
+  border-radius: 12px;
+  height: 3.3%;
+  width: 100%;
+}
+.comentario h3 {
+  color: #8A0914;
+  font-size: 1.5rem;
+  border-bottom: 2px solid #8A0914;
+  padding-bottom: 1px;
+}
+.presentacion{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 3%;
+}
+.avatar{
+  border-radius: 50%;
+  width: 8vw;
+  height:8vw;
+  background-size: cover;
+  background-position: center;
+}
+.fecha{
+    color: #5c5c5cd9;
+}
+.comentarios_oc{
+    display: none;
+}
+#comentarios:target .comentarios_oc{
+    display: inline-block;
+ }
+#comentarios:target .comentarios_mas {
+    display: none;
+ }
+#perfil_uno{
+    background-image: url(./imagenes/perfil-uno-celu.webp);
+}
+#perfil_dos{
+    background-image: url(./imagenes/perfil-dos-celu.webp);
+}
+#perfil_tres{
+    background-image: url(./imagenes/perfil-tres-celu.webp);
+}
+
+#perfil_cuatro{
+    background-image: url(./imagenes/perfil-cuatro-celu.webp);
+}
+ footer{
+    border-top: #8A0914 solid 2px;
+    font-weight: 400;  
+    text-align: center;
+}
+footer .contenedor-texto {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer-botones {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 5%;    
+}
+footer li{
+    list-style: none;
+}
+footer span{
+    padding-top: 4%;
+    color: #765d5dbe;   
+}
+.social-btn,.scroll-top {
+    display: block;
+    width: 9.3vw;
+    height: 9.3vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 30%;
+    border-radius: .5rem;
+    font-size: 0;
+}
+.social-btn:hover{
+    transform: scale(1.1);
+    transition: .3s ease;
+}
+#insta{
+    background-image: url(./imagenes/insta-celu.png);
+}
+#face{
+    background-image: url(./imagenes/face-celu.png);
+}
+#tw{
+    background-image: url(./imagenes/tw-celu.png);         
+}
+
+#subir{
+    background-image: url(./imagenes/subir-celu.png);
+}
+@media screen and (min-width: 576px){
+p{
+    margin-bottom: 1.1rem;
+}
+.botones{
+    font-size: 1.4rem;
+    width: 10rem;
+    height: auto;
+    padding: 1rem;
+    border-radius: .5rem;
+    margin: 1rem 0;
+    text-align: center;
+}
+h2{
+    font-size: 2rem;
+     line-height: 90%;
+     font-weight: 750;
+}
+#imagen-banner{
+   
+   background-image: url(./imagenes/banner-tablet.webp);    
+}
+#logo{
+    background-image: url(./imagenes/icono_tablet.webp);  
+}
+#parrafo_banner{
+    font-size: 1.3rem;
+}
+#tarjetas-flip{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 3.5vw;
+}
+.card{
+    width: 19.2rem;
+    height: 19.2rem;
+}
+.back{
+    font-weight: 300;
+    font-size: 1.1rem;
+     font-weight: 280; 
+}
+#genesis{
+    background-image: url(./imagenes/genesis_tablet.webp);
+}
+
+#psicologia{
+    background-image: url(./imagenes/psicologia_tablet.webp);
+}
+
+#costo{
+    background-image: url(./imagenes/costo_tablet.webp);
+}
+
+#inovacion{
+    background-image: url(./imagenes/tradicion_tablet.webp);
+}
+.imagen_argumento{
+    width: 100%;
+    height: calc(45vw * 768 / 533);
+    background-image: url(./imagenes/banner_pelicula_tablet.webp);
+    max-height: 533px;
+}
+#dos{
+    background-image: url(./imagenes/banner_argumentofinal_tablet.webp);
+    width: 100%;
+    height: calc(44vw * 799 / 533);
+    max-height: 533px;
+}
+#perfil_uno{
+    background-image: url(./imagenes/perfil-uno-tablet.webp);
+}
+#perfil_dos{
+    background-image: url(./imagenes/perfil-dos-tablet.webp);
+}
+#perfil_tres{
+    background-image: url(./imagenes/perfil-tres-tablet.webp);
+}
+#perfil_cuatro{
+    background-image: url(./imagenes/perfil-cuatro-tablet.webp);
+}
+.social-btn, .scroll-top{
+    width: 8vw;
+    height: 8vw;
+}
+#insta{
+    background-image: url(./imagenes/insta-tablet.png);
+}
+#face{
+    background-image: url(./imagenes/face-tablet.png);
+}
+#tw{
+    background-image: url(./imagenes/tw-tablet.png);         
+}
+#subir{
+    background-image: url(./imagenes/subir-celu.png);
+}
+}
+@media screen and (min-width: 800px){
+body{
+    background: linear-gradient( #898377e8, #898377e8); 
+}
+#contenedor_mayor{
+    background-color: #cfceca;
+    width: 100%; 
+    max-width: 1200px;
+    margin: auto; 
+    box-shadow: 5px 5px 10px rgba(22, 8, 2, 0.404);
+    margin: auto;
+}
+.contenedor-texto{
+    font-size: 1.4rem;
+    line-height: 1.9rem;    
+}
+p{
+    margin-bottom: 2.5%;    
+}
+.botones{
+    font-weight: 600;
+}
+h2{
+    font-size: 2.8rem;
+    font-weight: 790;
+    text-align: center;
+}
+#imagen-banner {
+width: 100%;
+   max-width: 900px;
+   background-image: url(./imagenes/banner-compu.webp);
+   background-size: contain;
+   background-repeat: no-repeat;
+   background-position: center;
+   margin: auto;
+   max-height: 800px;
+}
+#logo{
+    background-image: url(./imagenes/icono_compu.webp);
+    width: 60px;
+    height: 60px;
+    margin-left: 4%;
+    margin-top: 4%;
+    background-size: contain;
+}
+#parrafo_banner h1{
+    font-size: 5.9rem ;
+}
+#parrafo_banner {
+  font-size: 1.5rem;
+  width: fit-content; 
+  margin: 0 auto 2rem;
+}
+#tarjetas-flip{
+    margin-top: 1.5rem; 
+    gap: 1.5vW;
+}
+.card{
+    width: 19.5rem;
+    height: 19.5rem;    
+}
+#genesis{
+    background-image: url(./imagenes/genesis_compu.webp);
+}
+#psicologia{
+    background-image: url(./imagenes/psicologia_compu.webp);
+}
+#costo{
+    background-image: url(./imagenes/costo_compu.webp);
+}
+#inovacion{
+    background-image: url(./imagenes/tradicion_compu.webp);
+}
+.imagen_argumento {
+   width: 100%;
+   max-width: 900px;
+   max-height: 600px;
+   background-image: url(./imagenes/banner_pelicula_compu.webp);
+   margin: auto;
+}
+#dos {
+   width: 100%;
+   max-width: 900px;
+   max-height: 600px;
+   background-image: url(./imagenes/banner_argumentofinal_compu.webp);
+   margin: auto;
+}
+.comentario{
+    width: 80%;
+}
+#perfil_uno{
+    background-image: url(./imagenes/perfil-uno-compu.webp);
+}
+#perfil_dos{
+    background-image: url(./imagenes/perfil-dos-compu.webp);
+}
+#perfil_tres{
+    background-image: url(./imagenes/perfil-tres-compu.webp);
+}
+#perfil_cuatro{
+    background-image: url(./imagenes/perfil-cuatro-compu.webp);
+}
+footer .contenedor-texto{
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 90%;
+    margin: 0 auto;
+}
+.footer-botones{
+    order: 2;
+    justify-content: flex-end;
+    margin-bottom: 0;
+}
+.redes{
+    display: flex;
+    gap: 1.5rem;
+    margin-right: 4rem;
+}
+.social-btn, .scroll-top{
+    width: 3.1rem;
+    height: 3.1rem;
+    margin-bottom: 0;
+}
+#insta{
+    background-image: url(./imagenes/insta-compu.png);
+}
+#face{
+    background-image: url(./imagenes/face-compu.png);
+}
+#tw{
+    background-image: url(./imagenes/tw-compu.png);         
+}
+#subir{
+    background-image: url(./imagenes/subir-compu.png);
+}
+}
+
